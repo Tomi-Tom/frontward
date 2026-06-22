@@ -1,0 +1,48 @@
+{
+  "name": "@tomi_tom/frontward",
+  "version": "0.2.0",
+  "description": "Audit Markdown front-matter across a folder before your build breaks: catch missing fields, key typos, type/enum/date issues, and cross-file inconsistency. Zero-config, framework-agnostic, zero runtime deps.",
+  "keywords": [
+    "frontmatter",
+    "front-matter",
+    "yaml",
+    "markdown",
+    "mdx",
+    "lint",
+    "validate",
+    "audit",
+    "astro",
+    "hugo",
+    "jekyll",
+    "eleventy",
+    "obsidian",
+    "cli",
+    "ci"
+  ],
+  "type": "module",
+  "bin": {
+    "frontward": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "tomi_tom",
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
